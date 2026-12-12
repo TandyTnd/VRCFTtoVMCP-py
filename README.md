@@ -7,7 +7,7 @@ Tested on a Fedora Setup
 * Steam version of VRCFaceTracking with SteamLink VRCFT Module
 * Warudo VMC Receiver (It needs to be above the SteamVR Character Tracker)
 
-Feel free to suggest any changes, I make no promises of updating/fixing anythin here tough.
+Feel free to suggest any changes, I make no promises of updating/fixing anything here tough.
 
 # VRCFTtoVMCP-py
 
