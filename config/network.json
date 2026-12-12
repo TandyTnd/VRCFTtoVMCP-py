@@ -1,0 +1,7 @@
+{
+  "listen_ip": "127.0.0.1",
+  "listen_port": 9000,
+  "vmc_ip": "127.0.0.1",
+  "vmc_port": 39539,
+  "send_rate": 60
+}

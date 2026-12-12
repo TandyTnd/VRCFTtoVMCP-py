@@ -1,0 +1,131 @@
+
+{
+  "ue_keys_order": [
+    "EyeLookOutRight", "EyeLookInRight", "EyeLookUpRight", "EyeLookDownRight",
+    "EyeLookOutLeft", "EyeLookInLeft", "EyeLookUpLeft", "EyeLookDownLeft",
+    "EyeClosedRight", "EyeClosedLeft", "EyeDilationRight", "EyeDilationLeft",
+    "EyeConstrictRight", "EyeConstrictLeft", "EyeSquintRight", "EyeSquintLeft",
+    "EyeWideRight", "EyeWideLeft", "BrowPinchRight", "BrowPinchLeft",
+    "BrowLowererRight", "BrowLowererLeft", "BrowInnerUpRight", "BrowInnerUpLeft",
+    "BrowOuterUpRight", "BrowOuterUpLeft", "NasalDilationRight", "NasalDilationLeft",
+    "NasalConstrictRight", "NasalConstrictLeft", "CheekSquintRight", "CheekSquintLeft",
+    "CheekPuffRight", "CheekPuffLeft", "CheekSuckRight", "CheekSuckLeft",
+    "JawOpen", "JawRight", "JawLeft", "JawForward", "JawBackward", "JawClench",
+    "JawMandibleRaise", "MouthClosed", "LipSuckUpperRight", "LipSuckUpperLeft",
+    "LipSuckLowerRight", "LipSuckLowerLeft", "LipSuckCornerRight", "LipSuckCornerLeft",
+    "LipFunnelUpperRight", "LipFunnelUpperLeft", "LipFunnelLowerRight", "LipFunnelLowerLeft",
+    "LipPuckerUpperRight", "LipPuckerUpperLeft", "LipPuckerLowerRight", "LipPuckerLowerLeft",
+    "MouthUpperUpRight", "MouthUpperUpLeft", "MouthUpperDeepenRight", "MouthUpperDeepenLeft",
+    "NoseSneerRight", "NoseSneerLeft", "MouthLowerDownRight", "MouthLowerDownLeft",
+    "MouthUpperRight", "MouthUpperLeft", "MouthLowerRight", "MouthLowerLeft",
+    "MouthCornerPullRight", "MouthCornerPullLeft", "MouthCornerSlantRight", "MouthCornerSlantLeft",
+    "MouthFrownRight", "MouthFrownLeft", "MouthStretchRight", "MouthStretchLeft",
+    "MouthDimpleRight", "MouthDimpleLeft", "MouthRaiserUpper", "MouthRaiserLower",
+    "MouthPressRight", "MouthPressLeft", "MouthTightenerRight", "MouthTightenerLeft",
+    "TongueOut", "TongueUp", "TongueDown", "TongueRight", "TongueLeft",
+    "TongueRoll", "TongueBendDown", "TongueCurlUp", "TongueSquish", "TongueFlat",
+    "TongueTwistRight", "TongueTwistLeft", "SoftPalateClose", "ThroatSwallow",
+    "NeckFlexRight", "NeckFlexLeft"
+  ],
+  "perfectsync_blendshapes": {
+    "EyeBlinkLeft": [["EyeClosedLeft", 1.0]],
+    "EyeLookDownLeft": [["EyeLookDownLeft", 1.0]],
+    "EyeLookInLeft": [["EyeLookInLeft", 1.0]],
+    "EyeLookOutLeft": [["EyeLookOutLeft", 1.0]],
+    "EyeLookUpLeft": [["EyeLookUpLeft", 1.0]],
+    "EyeSquintLeft": [["EyeSquintLeft", 1.0]],
+    "EyeWideLeft": [["EyeWideLeft", 1.0]],
+    "EyeBlinkRight": [["EyeClosedRight", 1.0]],
+    "EyeLookDownRight": [["EyeLookDownRight", 1.0]],
+    "EyeLookInRight": [["EyeLookInRight", 1.0]],
+    "EyeLookOutRight": [["EyeLookOutRight", 1.0]],
+    "EyeLookUpRight": [["EyeLookUpRight", 1.0]],
+    "EyeSquintRight": [["EyeSquintRight", 1.0]],
+    "EyeWideRight": [["EyeWideRight", 1.0]],
+    "JawForward": [["JawForward", 1.0]],
+    "JawLeft": [["JawLeft", 1.0]],
+    "JawRight": [["JawRight", 1.0]],
+    "JawOpen": [["JawOpen", 1.0]],
+    "MouthClose": [["MouthClosed", 1.0]],
+    "MouthFunnel": [
+      ["LipFunnelUpperLeft", 0.25],
+      ["LipFunnelUpperRight", 0.25],
+      ["LipFunnelLowerLeft", 0.25],
+      ["LipFunnelLowerRight", 0.25]
+    ],
+    "MouthPucker": [
+      ["LipPuckerUpperLeft", 0.25],
+      ["LipPuckerUpperRight", 0.25],
+      ["LipPuckerLowerLeft", 0.25],
+      ["LipPuckerLowerRight", 0.25]
+    ],
+    "MouthLeft": [
+      ["MouthUpperLeft", 0.5],
+      ["MouthLowerLeft", 0.5]
+    ],
+    "MouthRight": [
+      ["MouthUpperRight", 0.5],
+      ["MouthLowerRight", 0.5]
+    ],
+    "MouthSmileLeft": [
+      ["MouthCornerPullLeft", 0.8],
+      ["MouthCornerSlantLeft", 0.2]
+    ],
+    "MouthSmileRight": [
+      ["MouthCornerPullRight", 0.8],
+      ["MouthCornerSlantRight", 0.2]
+    ],
+    "MouthFrownLeft": [["MouthFrownLeft", 1.0]],
+    "MouthFrownRight": [["MouthFrownRight", 1.0]],
+    "MouthDimpleLeft": [["MouthDimpleLeft", 1.0]],
+    "MouthDimpleRight": [["MouthDimpleRight", 1.0]],
+    "MouthStretchLeft": [["MouthStretchLeft", 1.0]],
+    "MouthStretchRight": [["MouthStretchRight", 1.0]],
+    "MouthRollLower": [
+      ["LipSuckLowerLeft", 0.5],
+      ["LipSuckLowerRight", 0.5]
+    ],
+    "MouthRollUpper": [
+      ["LipSuckUpperLeft", 0.5],
+      ["LipSuckUpperRight", 0.5]
+    ],
+    "MouthShrugLower": [["MouthRaiserLower", 1.0]],
+    "MouthShrugUpper": [["MouthRaiserUpper", 1.0]],
+    "MouthPressLeft": [["MouthPressLeft", 1.0]],
+    "MouthPressRight": [["MouthPressRight", 1.0]],
+    "MouthLowerDownLeft": [["MouthLowerDownLeft", 1.0]],
+    "MouthLowerDownRight": [["MouthLowerDownRight", 1.0]],
+    "MouthUpperUpLeft": [["MouthUpperUpLeft", 1.0]],
+    "MouthUpperUpRight": [["MouthUpperUpRight", 1.0]],
+    "BrowDownLeft": [
+      ["BrowLowererLeft", 0.5],
+      ["BrowPinchLeft", 0.5]
+    ],
+    "BrowDownRight": [
+      ["BrowLowererRight", 0.5],
+      ["BrowPinchRight", 0.5]
+    ],
+    "BrowInnerUp": [
+      ["BrowInnerUpLeft", 0.5],
+      ["BrowInnerUpRight", 0.5]
+    ],
+    "BrowOuterUpLeft": [["BrowOuterUpLeft", 1.0]],
+    "BrowOuterUpRight": [["BrowOuterUpRight", 1.0]],
+    "CheekPuff": [
+      ["CheekPuffLeft", 0.5],
+      ["CheekPuffRight", 0.5]
+    ],
+    "CheekSquintLeft": [["CheekSquintLeft", 1.0]],
+    "CheekSquintRight": [["CheekSquintRight", 1.0]],
+    "NoseSneerLeft": [["NoseSneerLeft", 1.0]],
+    "NoseSneerRight": [["NoseSneerRight", 1.0]],
+    "TongueOut": [["TongueOut", 1.0]]
+  },
+  "eye_target_config": {
+    "use_eye_target": true,
+    "multiplier_up": 1.0,
+    "multiplier_down": 1.0,
+    "multiplier_left": 1.0,
+    "multiplier_right": 1.0
+  }
+}
