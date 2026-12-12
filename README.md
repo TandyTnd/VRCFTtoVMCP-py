@@ -1,4 +1,13 @@
-EVERYTHING HERE IS AI GENERATED, I MADE THIS BECAUSE THE ORIGINAL PROJECT CRASHES WHEN USING PROTON AND I WANTED TO TRY WARUDO FROM A LINUX SETUP. 
+EVERYTHING HERE IS AI GENERATED, I MADE THIS BECAUSE THE ORIGINAL PROJECT CRASHES WHEN USING PROTON AND I WANTED TO TRY WARUDO FROM A LINUX SETUP.
+
+Tested on a Fedora Setup
+
+* Steam Link 
+* Quest Pro
+* Steam version of VRCFaceTracking with SteamLink VRCFT Module
+* Warudo VMC Receiver (It needs to be above the SteamVR Character Tracker)
+
+Feel free to suggest any changes, I make no promises of updating/fixing anythin here tough.
 
 # VRCFTtoVMCP-py
 
@@ -19,7 +28,7 @@ cd VRCFTtoVMCP-py
 
 2. Make the launcher script executable (it will automatically create `.venv` and install `requirements.txt` on first run):
 ```bash
-chmod +x run.sh
+chmod +x vrcft_to_vmcp.sh
 ```
 
 *(Optional)* Manual setup if you don't want to use `run.sh`:
@@ -36,12 +45,12 @@ pip install -r requirements.txt
 
 **Silent mode (status confirmations only):**
 ```bash
-./run.sh
+./vrcft_to_vmcp.sh
 ```
 
 **Debug mode (prints live blendshape values every 1 second):**
 ```bash
-./run.sh --print
+./vrcft_to_vmcp.sh --print
 ```
 
 ## One-Click Desktop Shortcut (Linux)
