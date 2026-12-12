@@ -2,7 +2,7 @@ EVERYTHING HERE IS AI GENERATED, I MADE THIS BECAUSE THE ORIGINAL PROJECT CRASHE
 
 # VRCFTtoVMCP-py
 
-A shitty, vibe-coded Linux/Python port made in around 1 hour. Heavily based on https://github.com/tkns3/VRCFTtoVMCP/tree/master
+A shitty, vibe-coded Linux/Python "port" made in around 1 hour. Heavily based on https://github.com/tkns3/VRCFTtoVMCP/tree/master
 
 It intercepts VRCFaceTracking's `/tracking/face/v1` OSC stream (default port `9000`), converts the 102-byte Unified Expressions blob into the 52 PerfectSync (ARKit) blendshapes + `/VMC/Ext/Set/Eye` gaze data, and blasts it out over VMCProtocol (default port `39539`). No WPF, no Windows, no GUI—just a headless Python script.
 
